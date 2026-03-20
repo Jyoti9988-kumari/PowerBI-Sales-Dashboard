@@ -1,7 +1,7 @@
 # PowerBI-Sales-Dashboard
 Power BI dashboard for sales analysis and insights
 
-# Power BI Sales Dashboard
+live link---https://surl.li/ifokao
 
 ## 📊 Project Overview
 This project analyzes sales data using Power BI to generate business insights.
